@@ -1,0 +1,27 @@
+2026-07-01 19:27:33,832 | WARNING | face-recognition-service | Multiple faces detected in a single image
+2026-07-01 19:31:12,689 | INFO | face-recognition-service | Encoded face successfully in 69256.21ms
+2026-07-01 19:32:14,623 | INFO | face-recognition-service | Encoded face successfully in 2642.07ms
+2026-07-01 19:32:56,354 | INFO | face-recognition-service | Encoded face successfully in 2260.53ms
+2026-07-01 19:34:58,863 | INFO | face-recognition-service | Encoded face successfully in 2290.27ms
+2026-07-01 19:35:26,501 | INFO | face-recognition-service | Verify result: match=True, distance=0.0000, threshold=10.0, took 2263.75ms
+2026-07-01 19:37:08,795 | INFO | face-recognition-service | Verify result: match=False, distance=10.4090, threshold=10.0, took 2242.03ms
+2026-07-01 19:38:42,411 | INFO | face-recognition-service | Verify result: match=False, distance=10.4090, threshold=10.0, took 2264.1ms
+2026-07-01 19:40:19,846 | INFO | face-recognition-service | Verify result: match=False, distance=14.5016, threshold=10.0, took 2601.8ms
+2026-07-01 19:40:31,936 | INFO | face-recognition-service | Verify result: match=True, distance=0.0000, threshold=10.0, took 1964.54ms
+2026-07-01 19:46:18,547 | INFO | face-recognition-service | Encoded face successfully in 2597.93ms
+2026-07-01 19:46:30,065 | INFO | face-recognition-service | Verify result: match=False, distance=14.5016, threshold=10.0, took 2539.06ms
+2026-07-01 19:46:44,954 | INFO | face-recognition-service | Verify result: match=True, distance=0.0000, threshold=10.0, took 1948.39ms
+2026-07-01 19:47:11,025 | INFO | face-recognition-service | Verify result: match=True, distance=9.9302, threshold=10.0, took 1969.25ms
+2026-07-01 19:47:53,536 | INFO | face-recognition-service | Verify result: match=False, distance=11.9961, threshold=10.0, took 2224.0ms
+2026-07-01 19:48:34,142 | INFO | face-recognition-service | Verify result: match=True, distance=7.0223, threshold=10.0, took 2536.35ms
+2026-07-01 19:50:48,941 | INFO | face-recognition-service | Verify result: match=False, distance=15.8664, threshold=10.0, took 2485.55ms
+2026-07-01 19:52:48,266 | INFO | face-recognition-service | Encoded face successfully in 2574.29ms
+2026-07-01 19:53:11,597 | INFO | face-recognition-service | Verify result: match=True, distance=0.0000, threshold=10.0, took 2509.78ms
+2026-07-01 19:53:33,075 | INFO | face-recognition-service | Verify result: match=True, distance=8.0005, threshold=10.0, took 2541.27ms
+2026-07-01 19:53:56,590 | INFO | face-recognition-service | Verify result: match=True, distance=7.0080, threshold=10.0, took 2587.02ms
+2026-07-01 19:54:37,053 | INFO | face-recognition-service | Verify result: match=True, distance=9.4890, threshold=10.0, took 1845.55ms
+2026-07-01 19:55:23,599 | INFO | face-recognition-service | Verify result: match=False, distance=10.4793, threshold=10.0, took 2163.61ms
+2026-07-01 19:55:54,769 | INFO | face-recognition-service | Verify result: match=True, distance=9.9753, threshold=10.0, took 2436.31ms
+2026-07-01 19:56:21,410 | INFO | face-recognition-service | Verify result: match=True, distance=8.2546, threshold=10.0, took 2421.03ms
+2026-07-01 19:57:05,592 | INFO | face-recognition-service | Verify result: match=False, distance=14.1426, threshold=10.0, took 2924.84ms
+2026-07-01 20:01:19,233 | INFO | face-recognition-service | Verify result: match=True, distance=7.8096, threshold=10.0, took 2205.3ms
